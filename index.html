@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Second Chance Audio LLC — Vintage Audio, Software &amp; Original Audio</title>
+  <meta name="description" content="Second Chance Audio LLC in Ashton, Idaho — vintage stereo restoration and local hi-fi systems, Otherworldly News Radio, 7-Bit Rocker, and independent learning apps.">
+  <meta property="og:title" content="Second Chance Audio LLC">
+  <meta property="og:description" content="Vintage Audio Restoration, Independent Software &amp; Original Audio Projects in Eastern Idaho.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/second-chance-audio-logo.png">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=2">
+</head>
+<body data-theme="home">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="index.html" aria-label="Second Chance Audio LLC — Home">
+        <img class="brand-logo" src="assets/images/second-chance-audio-logo.png" alt="Second Chance Audio">
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+        <span>Menu</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" data-site-nav aria-label="Primary navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="vintage-audio.html">Vintage Audio</a>
+        <a href="otherworldly-news-radio.html">Otherworldly News Radio</a>
+        <a href="7-bit-rocker.html">7-Bit Rocker</a>
+        <a href="learning-apps.html">Learning Apps</a>
+        <a href="#about">About &amp; Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero + Interactive Analog Tuner -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">
+            <span class="led-dot" aria-hidden="true"></span>
+            Second Chance Audio LLC • Eastern Idaho
+          </span>
+          <h1 class="sr-only">Second Chance Audio LLC</h1>
+          <img class="hero-logo" src="assets/images/second-chance-audio-logo.png" alt="Second Chance Audio">
+          <p class="hero-tagline">Vintage Audio Restoration, Independent Software &amp; Original Audio Projects</p>
+          <p class="hero-desc">
+            From bench-tested classic stereo receivers and local Eastern Idaho hi-fi setups to original audio storytelling, retro-inspired sound projects, and focused learning apps.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#projects">Explore Projects</a>
+            <a class="btn btn-secondary" href="#contact">Contact &amp; Terms</a>
+          </div>
+        </div>
+
+        <aside class="tuner-chassis" data-tuner aria-label="Interactive project channel tuner">
+          <div class="tuner-topbar">
+            <span>SCA-400 Solid State Tuner</span>
+            <span class="stereo-indicator">
+              <span class="led-dot" aria-hidden="true"></span>
+              FM Stereo
+            </span>
+          </div>
+
+          <div class="tuner-window">
+            <div class="tuner-scale" aria-hidden="true">
+              <div class="tuner-ticks">
+                <div class="tuner-tick"><span>87.3</span></div>
+                <div class="tuner-tick"><span>94.7</span></div>
+                <div class="tuner-tick"><span>101.3</span></div>
+                <div class="tuner-tick"><span>107.1</span></div>
+              </div>
+              <div class="tuner-needle" data-tuner-needle></div>
+            </div>
+
+            <div class="tuner-readout" aria-live="polite">
+              <div>
+                <div class="tuner-readout-meta" data-tuner-meta>CH-01 • 87.3 FM</div>
+                <div class="tuner-readout-title" data-tuner-title>Otherworldly News Radio</div>
+                <p class="tuner-readout-desc" data-tuner-desc>
+                  Original late-night audio storytelling and offbeat transmissions from beyond the dial.
+                </p>
+              </div>
+              <a class="btn btn-secondary btn-sm" data-tuner-cta href="otherworldly-news-radio.html">Tune In &rarr;</a>
+            </div>
+          </div>
+
+          <div class="tuner-presets" role="group" aria-label="Select channel">
+            <button
+              class="preset-btn is-active"
+              type="button"
+              data-preset
+              data-channel="CH-01"
+              data-freq="87.3"
+              data-pos="12.5"
+              data-title="Otherworldly News Radio"
+              data-desc="Original late-night audio storytelling and offbeat transmissions from beyond the dial."
+              data-href="otherworldly-news-radio.html"
+              aria-pressed="true"
+            >
+              <span class="preset-top">CH-01 <span class="preset-led" aria-hidden="true"></span></span>
+              <span class="preset-name">Otherworldly Radio</span>
+            </button>
+
+            <button
+              class="preset-btn"
+              type="button"
+              data-preset
+              data-channel="CH-02"
+              data-freq="94.7"
+              data-pos="37.5"
+              data-title="Vintage Audio Repair &amp; Sales"
+              data-desc="Servicing, testing, and refurbishing classic receivers, turntables, tape decks, and local hi-fi packages."
+              data-href="vintage-audio.html"
+              aria-pressed="false"
+            >
+              <span class="preset-top">CH-02 <span class="preset-led" aria-hidden="true"></span></span>
+              <span class="preset-name">Vintage Audio</span>
+            </button>
+
+            <button
+              class="preset-btn"
+              type="button"
+              data-preset
+              data-channel="CH-03"
+              data-freq="101.3"
+              data-pos="62.5"
+              data-title="7-Bit Rocker"
+              data-desc="Chart Less, Rock More — playability-first automated rhythm-game charting app &amp; CLI for YARG, Clone Hero, and Rock Band 3."
+              data-href="7-bit-rocker.html"
+              aria-pressed="false"
+            >
+              <span class="preset-top">CH-03 <span class="preset-led" aria-hidden="true"></span></span>
+              <span class="preset-name">7-Bit Rocker</span>
+            </button>
+
+            <button
+              class="preset-btn"
+              type="button"
+              data-preset
+              data-channel="CH-04"
+              data-freq="107.1"
+              data-pos="87.5"
+              data-title="Learning Apps &amp; Utilities"
+              data-desc="Focused educational mobile applications and practical audio tools built independently."
+              data-href="learning-apps.html"
+              aria-pressed="false"
+            >
+              <span class="preset-top">CH-04 <span class="preset-led" aria-hidden="true"></span></span>
+              <span class="preset-name">Learning Apps</span>
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projects & Services Hub -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="mono-label">Workshop Channels</span>
+            <h2>Projects &amp; Services</h2>
+          </div>
+          <p>Four independent disciplines sharing one roof — pick a channel to explore details, releases, or local service options.</p>
+        </div>
+
+        <div class="grid-2">
+          <!-- CH-01 -->
+          <article class="project-card">
+            <div>
+              <div class="card-top">
+                <span class="channel-badge"><span class="led-dot" aria-hidden="true"></span> CH-01 • 87.3 FM • Audio Fiction</span>
+                <span class="card-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 18v3M8 21h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                    <rect x="9" y="4" width="6" height="10" rx="3" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M5 11a7 7 0 0 0 14 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </span>
+              </div>
+              <h3>Otherworldly News Radio</h3>
+              <p>
+                An original audio storytelling series tuned to strange dispatches, late-night broadcasts, and weird happenings from just off the main frequency.
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Audio Storytelling</li>
+                <li class="tag">Original Broadcasts</li>
+                <li class="tag">Episodes</li>
+              </ul>
+            </div>
+            <a class="card-link" href="otherworldly-news-radio.html">Tune Into Radio &rarr;</a>
+          </article>
+
+          <!-- CH-02 -->
+          <article class="project-card">
+            <div>
+              <div class="card-top">
+                <span class="channel-badge"><span class="led-dot" aria-hidden="true"></span> CH-02 • Service &amp; Sales</span>
+                <span class="card-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                    <rect x="3" y="6" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                    <circle cx="8" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/>
+                    <path d="M13 10h5M13 14h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </span>
+              </div>
+              <h3>Vintage Audio Restoration &amp; Repair</h3>
+              <p>
+                Servicing, testing, and refurbishing classic stereo receivers, amplifiers, turntables, tape decks, and speakers — plus complete local hi-fi packages in Eastern Idaho.
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Bench Testing</li>
+                <li class="tag">Local Hi-Fi Systems</li>
+                <li class="tag">30-Day Guarantee</li>
+              </ul>
+            </div>
+            <a class="card-link" href="vintage-audio.html">Open Vintage Audio &rarr;</a>
+          </article>
+
+          <!-- CH-03 -->
+          <article class="project-card">
+            <div>
+              <div class="card-top">
+                <span class="channel-badge"><span class="led-dot" aria-hidden="true"></span> CH-03 • 101.3 FM • Auto-Charter</span>
+                <span class="card-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                    <path d="M3 12h3l2-6 3 12 3-9 2 5 2-2h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </div>
+              <h3>7-Bit Rocker</h3>
+              <p>
+                Chart Less, Rock More — an automated, playability-first rhythm-game charting pipeline &amp; retro video game desktop app for YARG, Clone Hero, and Rock Band 3 customs.
+              </p>
+              <ul class="tag-list">
+                <li class="tag">YARG &amp; Clone Hero</li>
+                <li class="tag">Rock Band 3</li>
+                <li class="tag">Open Source + Commercial</li>
+              </ul>
+            </div>
+            <a class="card-link" href="7-bit-rocker.html">Explore 7-Bit Rocker &rarr;</a>
+          </article>
+
+          <!-- CH-04 -->
+          <article class="project-card">
+            <div>
+              <div class="card-top">
+                <span class="channel-badge"><span class="led-dot" aria-hidden="true"></span> CH-04 • Independent Software</span>
+                <span class="card-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                    <rect x="6" y="3" width="12" height="18" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M10 17h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </span>
+              </div>
+              <h3>Learning Apps &amp; Utilities</h3>
+              <p>
+                Focused educational mobile applications and practical audio utilities designed to be clear, lightweight, and genuinely useful without bloat.
+              </p>
+              <ul class="tag-list">
+                <li class="tag">Educational Apps</li>
+                <li class="tag">Audio Utilities</li>
+                <li class="tag">App Support</li>
+              </ul>
+            </div>
+            <a class="card-link" href="learning-apps.html">Browse Learning Apps &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand-Focused About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="mono-label">About the Workshop</span>
+            <h2>About Second Chance Audio</h2>
+          </div>
+        </div>
+
+        <div class="panel about-panel">
+          <div>
+            <p>
+              <strong>Second Chance Audio LLC</strong> is an independent Eastern Idaho studio and workshop dedicated to giving great ideas — and great classic hardware — a second life.
+            </p>
+            <p>
+              On the hardware side, classic receivers, turntables, and tape decks are cleaned, tested, and brought back into reliable daily service for local listeners. On the digital and creative side, the same curiosity fuels focused educational apps, retro-inspired audio experiments, and original storytelling.
+            </p>
+            <p style="margin-bottom: 0;">
+              Everything released under Second Chance Audio prioritizes practical craft, honest testing, and clean design — whether it sits on a shelf in your living room or runs in your pocket.
+            </p>
+          </div>
+
+          <div class="pillars">
+            <div class="pillar-item">
+              <h3>Bench-Tested Hardware</h3>
+              <p>Every restored stereo component is inspected and tested before local delivery or handoff.</p>
+            </div>
+            <div class="pillar-item">
+              <h3>Independent Software</h3>
+              <p>Small, purpose-built learning apps and audio utilities with zero clutter.</p>
+            </div>
+            <div class="pillar-item">
+              <h3>Original Audio Projects</h3>
+              <p>Homegrown audio fiction and retro sound experiments crafted in-house.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service & Sales Terms + Privacy-Friendly Contact -->
+    <section class="section section-tight" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="panel">
+            <span class="mono-label">Terms &amp; Guarantee</span>
+            <h2 style="margin-top: 0.45rem;">Service &amp; Sales Terms</h2>
+            <p style="margin-bottom: 0;">
+              All restored equipment is tested prior to delivery. In-person equipment sales and repair services are covered by a 30-day workmanship guarantee; digital applications are governed by their respective app store terms.
+            </p>
+          </div>
+
+          <div class="panel">
+            <span class="mono-label">Get in Touch</span>
+            <h2 style="margin-top: 0.45rem;">Contact</h2>
+            <ul class="contact-meta">
+              <li><strong>Business</strong> <span>Second Chance Audio LLC</span></li>
+              <li><strong>Location</strong> <span>Ashton, Idaho (Fremont County — serving Eastern Idaho)</span></li>
+              <li><strong>Email</strong> <a href="mailto:admin@secondchanceaudio.com">admin@secondchanceaudio.com</a></li>
+            </ul>
+            <div class="btn-row">
+              <a class="btn btn-primary btn-sm" href="mailto:admin@secondchanceaudio.com">Email Workshop</a>
+              <button
+                class="btn btn-secondary btn-sm"
+                type="button"
+                data-copy-email="admin@secondchanceaudio.com"
+                aria-describedby="home-copy-feedback"
+              >
+                Copy Email
+              </button>
+            </div>
+            <p class="copy-feedback" id="home-copy-feedback" aria-live="polite" style="margin: 0.65rem 0 0;"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span data-year>2026</span> Second Chance Audio LLC. All rights reserved.</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="vintage-audio.html">Vintage Audio</a>
+        <a href="otherworldly-news-radio.html">Otherworldly News Radio</a>
+        <a href="7-bit-rocker.html">7-Bit Rocker</a>
+        <a href="learning-apps.html">Learning Apps</a>
+        <a href="mailto:admin@secondchanceaudio.com">admin@secondchanceaudio.com</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

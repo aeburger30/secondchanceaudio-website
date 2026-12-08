@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7-Bit Rocker (AutoCharter) — Second Chance Audio LLC</title>
+  <meta name="description" content="7-Bit Rocker (Desktop v1.0.0 / AutoCharter Engine v7.0.0) — automated, playability-first rhythm-game charting pipeline &amp; desktop app for YARG, Clone Hero, and Rock Band 3.">
+  <meta property="og:title" content="7-Bit Rocker (AutoCharter) — Second Chance Audio LLC">
+  <meta property="og:description" content="Chart Less, Rock More — turn full-mix songs or multi-stem folders into ergonomic EMHX full-band rhythm-game packages for YARG, Clone Hero, and Rock Band 3.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/7br-logo.png">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=2">
+</head>
+<body data-theme="rocker">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="index.html" aria-label="Second Chance Audio LLC — Home">
+        <img class="brand-logo" src="assets/images/second-chance-audio-logo.png" alt="Second Chance Audio">
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+        <span>Menu</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" data-site-nav aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="vintage-audio.html">Vintage Audio</a>
+        <a href="otherworldly-news-radio.html">Otherworldly News Radio</a>
+        <a href="7-bit-rocker.html" aria-current="page">7-Bit Rocker</a>
+        <a href="learning-apps.html">Learning Apps</a>
+        <a href="index.html#about">About &amp; Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Banner -->
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>7-Bit Rocker</span>
+        </nav>
+
+        <div class="banner-grid">
+          <div>
+            <span class="channel-badge"><span class="led-dot" aria-hidden="true"></span> CH-03 • 101.3 FM • Desktop v1.0.0 / Engine v7.0.0</span>
+            <h1 style="margin-top: 1rem;">7-Bit Rocker</h1>
+            <p class="hero-tagline">&ldquo;Chart Less, Rock More&rdquo; &mdash; &ldquo;The Last Bit is Up to You&rdquo;</p>
+            <p>
+              <strong>7-Bit Rocker</strong> (powered by <code>AutoCharter v7.0.0</code>) transforms full-mix songs or multi-stem folders into ergonomic, human-playable, 4-difficulty (<code>EMHX</code>) full-band rhythm-game packages for <strong>YARG</strong>, <strong>Clone Hero</strong>, and <strong>Rock Band 3 Customs (Magma/CARV)</strong> via a retro video game desktop GUI or unified CLI.
+            </p>
+            <p>
+              No automated charting program (as of now) is perfect &mdash; music is simply too varied and diverse for any single algorithm to capture every nuance. The objective of 7-Bit Rocker is to get you 90% of the way there &mdash; <strong>the last bit is up to you</strong>.
+            </p>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="https://github.com/aeburger30/7BitRocker/releases" target="_blank" rel="noopener noreferrer">Download Releases &rarr;</a>
+              <a class="btn btn-secondary" href="https://github.com/aeburger30/7BitRocker" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+              <a class="btn btn-secondary" href="#licensing">Commercial Licensing</a>
+            </div>
+          </div>
+
+          <aside class="banner-visual" aria-label="7-Bit Rocker official badge">
+            <img
+              src="assets/images/7br-logo.png"
+              alt="7-Bit Rocker badge logo"
+              style="width: min(100%, 220px); height: auto; margin: 0 auto 1rem; filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.5));"
+            >
+            <div class="mono-label" style="text-align: center;">Desktop v1.0.0 • Engine v7.0.0</div>
+            <p style="margin: 0.25rem 0 0; font-size: 0.9rem; text-align: center;">YARG • Clone Hero • Rock Band 3 Customs</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multi-Platform Export Formats -->
+    <section class="section" id="exports">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="mono-label">Output Targets</span>
+            <h2>Multi-Platform Export Formats</h2>
+          </div>
+          <p>Ready-to-play packages and strict authoring packs tailored to your rhythm-game setup.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="panel">
+            <h3>YARG &mdash; Song Folder</h3>
+            <p style="margin-bottom: 0;">
+              Exports a ready-to-play <code>notes.mid</code> (<code>480</code> PPQN with dynamic meter &amp; <code>[ld_range_shift]</code>), multi-track <code>.ogg</code> Vorbis stems, <code>song.ini</code> metadata, and extracted <code>album.png</code> cover art.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Clone Hero / Moonscraper Folder</h3>
+            <p style="margin-bottom: 0;">
+              Emits both <code>notes.mid</code> and a synchronized <code>480</code>-resolution <code>notes.chart</code> complete with Pro Drum cymbals (<code>66/67/68</code>), 2x Kick (<code>32</code>), Star Power, and HOPO/Strum/Tap flags.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Single-File <code>.sng</code> Package</h3>
+            <p style="margin-bottom: 0;">
+              Bundles audio stems, song metadata, album art, and the full chart into a single official <code>SNGPKG</code> v1 <code>.sng</code> archive for drag-and-drop play in YARG and Clone Hero v1.1+.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Rock Band 3 &mdash; Authoring Pack</h3>
+            <p style="margin-bottom: 0;">
+              Produces strict Magma/CARV-compliant <code>notes.mid</code>, separated stems, and <code>CHARTER_NOTES.md</code> prepared for finishing touches in REAPER, Magma, or Onyx.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-Band + Pro Keys + Harmonies -->
+    <section class="section section-tight" id="instruments">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="mono-label">EMHX Instrument Coverage</span>
+            <h2>Full-Band + Pro Keys + Harmonies</h2>
+          </div>
+          <p>Four-difficulty (Expert, Hard, Medium, Easy) authoring generated directly from audio transients, pitch contours, and official charting rules.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="panel">
+            <h3>Guitar &amp; Bass</h3>
+            <p style="margin-bottom: 0;">
+              <code>PART GUITAR</code> and <code>PART BASS</code> use stateful Viterbi 5-lane fretboard pathing, bar-synchronous audio chroma riff locking, stereo-aware solo isolation, harmonic triad voicings, and explicit HOPO/Force Strum markers.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Pro Drums &amp; 2x Bass</h3>
+            <p style="margin-bottom: 0;">
+              <code>PART DRUMS</code> and <code>PART DRUMS_2X</code> feature dynamic meter detection (<code>4/4</code>, <code>3/4</code>, <code>6/8</code>, <code>2/4</code>, <code>5/8</code>, <code>7/8</code>), 3-way Pro Cymbals, Pro Toms, Drum Fills, and single-pedal vs. 2x kick pacing.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Pro Keys &amp; 5-Lane Keys</h3>
+            <p style="margin-bottom: 0;">
+              <code>PART REAL_KEYS</code> and <code>PART KEYS</code> combine sustain-aware 25-key Pro Keys viewport scheduling with hybrid acoustic piano and tonal synth hook recovery.
+            </p>
+          </article>
+
+          <article class="panel">
+            <h3>Vocals &amp; Harmonies</h3>
+            <p style="margin-bottom: 0;">
+              <code>PART VOCALS</code>, <code>HARM1</code>, and <code>HARM2</code> support multi-tier lyric alignment (<code>.lrc</code>, offline alignment, or acoustic fallback), melismas, talkies, and stem-backed pitch-verified harmonies.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How Charts Are Built & Benchmark Quality -->
+    <section class="section" id="architecture">
+      <div class="container">
+        <div class="panel about-panel">
+          <div>
+            <span class="mono-label">Clean-Room Pure-DSP Engine</span>
+            <h2 style="margin-top: 0.4rem;">How Charts Are Built</h2>
+            <p>
+              7-Bit Rocker generates notes directly from your song&rsquo;s audio transients, harmonic pitch contours, Viterbi fretboard pathing, and official RB3/RBN/CARV authoring rules &mdash; <strong>it was not built by scraping or training on community-authored charts</strong>.
+            </p>
+            <p style="margin-bottom: 0;">
+              Run songs through the retro video game desktop GUI or the unified CLI (<code>7br.py</code>), including gapless full-album stitching and deterministic Hard/Medium/Easy reductions. Optional audio helpers remain unbundled under their upstream licenses.
+            </p>
+          </div>
+
+          <div class="pillars">
+            <div class="pillar-item">
+              <h3>100% Benchmark Pass (20/20)</h3>
+              <p>98.62% Mean Familiarity &amp; 93.7% Mean Human Flow on Official Benchmark 2.0.</p>
+            </div>
+            <div class="pillar-item">
+              <h3>148/148 Playtest Pass</h3>
+              <p>Validated across the 148-song playtest library and 249 deterministic automated tests.</p>
+            </div>
+            <div class="pillar-item">
+              <h3>100% Pure-DSP Core</h3>
+              <p>Zero bundled neural weights and zero community-chart scraping.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual Licensing -->
+    <section class="section section-tight" id="licensing">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="mono-label">Open Source &amp; OEM</span>
+            <h2>Dual Licensing</h2>
+          </div>
+          <p>Free and open-source for community charters, with commercial licensing available directly through Second Chance Audio LLC.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="panel">
+            <span class="mono-label">Community Tier</span>
+            <h2 style="margin-top: 0.4rem;">Open-Source Community Edition (GNU GPLv3)</h2>
+            <p>
+              Free to download, run, study, and redistribute under the GNU General Public License v3.0 for individual charters, rhythm-game hobbyists, and open-source contributors.
+            </p>
+            <div class="btn-row">
+              <a class="btn btn-primary btn-sm" href="https://github.com/aeburger30/7BitRocker/releases" target="_blank" rel="noopener noreferrer">Download Releases &rarr;</a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/aeburger30/7BitRocker" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+            </div>
+          </div>
+
+          <div class="panel">
+            <span class="mono-label">Enterprise &amp; OEM Tier</span>
+            <h2 style="margin-top: 0.4rem;">Commercial / Enterprise License</h2>
+            <p>
+              Clean-room pure-DSP charting engine licensing directly from <strong>Second Chance Audio LLC</strong> for studios, game developers, and commercial products without GPLv3 copyleft obligations.
+            </p>
+            <div class="btn-row">
+              <a class="btn btn-primary btn-sm" href="mailto:admin@secondchanceaudio.com?subject=7-Bit%20Rocker%20Commercial%20License">Inquire About Commercial License</a>
+              <button class="btn btn-secondary btn-sm" type="button" data-copy-email="admin@secondchanceaudio.com" aria-describedby="rocker-copy-feedback">Copy Email</button>
+            </div>
+            <p class="copy-feedback" id="rocker-copy-feedback" aria-live="polite" style="margin: 0.65rem 0 0;"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span data-year>2026</span> Second Chance Audio LLC. All rights reserved.</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="vintage-audio.html">Vintage Audio</a>
+        <a href="otherworldly-news-radio.html">Otherworldly News Radio</a>
+        <a href="learning-apps.html">Learning Apps</a>
+        <a href="mailto:admin@secondchanceaudio.com">admin@secondchanceaudio.com</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

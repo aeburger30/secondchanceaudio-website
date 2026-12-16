@@ -765,6 +765,21 @@ p {
   color: var(--text-primary);
 }
 
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem 1.25rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-metal);
+}
+
+.card-actions .card-link {
+  padding-top: 0;
+  border-top: 0;
+}
+
 /* ==========================================================================
    About Workshop Pillars & Spec Strips
    ========================================================================== */

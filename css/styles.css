@@ -1026,6 +1026,148 @@ p {
 }
 
 /* ==========================================================================
+   Episode Reference Guide & Broadcast Chapters
+   ========================================================================== */
+.episode-spec-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.episode-spec-list li {
+  display: grid;
+  grid-template-columns: 98px minmax(0, 1fr);
+  gap: 0.75rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--border-metal);
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.episode-spec-list li:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.episode-spec-list strong {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--page-accent-bright);
+  padding-top: 0.15rem;
+}
+
+.toc-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-bottom: 1.75rem;
+}
+
+.toc-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.42rem 0.78rem;
+  border-radius: 999px;
+  background: var(--bg-panel-elevated);
+  border: 1px solid var(--border-metal-strong);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  transition: border-color var(--transition-fast), color var(--transition-fast), background var(--transition-fast);
+}
+
+.toc-pill:hover {
+  border-color: var(--page-accent);
+  color: var(--page-accent-bright);
+  background: var(--page-accent-glow);
+}
+
+.dossier-stack {
+  display: grid;
+  gap: 1.35rem;
+}
+
+.dossier-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.dossier-header h3 {
+  margin: 0;
+}
+
+.dossier-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.85rem 0 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.dossier-list li {
+  position: relative;
+  padding: 0.85rem 1rem 0.85rem 1.15rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-inset);
+  border: 1px solid var(--border-metal);
+  border-left: 3px solid var(--page-accent);
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.dossier-list strong {
+  color: var(--text-primary);
+}
+
+.chapter-panel {
+  background: var(--bg-inset);
+  border: 1px solid var(--border-metal-strong);
+  border-radius: var(--radius-md);
+  padding: 0.5rem 1.25rem;
+  box-shadow: var(--shadow-panel);
+}
+
+.chapter-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.chapter-item {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  gap: 1rem;
+  align-items: baseline;
+  padding: 0.62rem 0;
+  border-bottom: 1px solid var(--border-metal);
+}
+
+.chapter-item:last-child {
+  border-bottom: 0;
+}
+
+.chapter-time {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--page-accent-bright);
+  white-space: nowrap;
+}
+
+.chapter-title {
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+/* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
 @media (max-width: 1080px) {
@@ -1097,6 +1239,19 @@ p {
 
   .hero {
     padding: 2.5rem 0 2.5rem;
+  }
+
+  .chapter-panel {
+    padding: 0.4rem 0.9rem;
+  }
+
+  .chapter-item {
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  .episode-spec-list li {
+    grid-template-columns: 84px minmax(0, 1fr);
   }
 }
 

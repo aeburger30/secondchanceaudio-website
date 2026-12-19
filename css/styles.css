@@ -187,6 +187,17 @@ p {
   color: var(--text-secondary);
 }
 
+code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  padding: 0.1rem 0.38rem;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-metal);
+  color: var(--text-primary);
+  word-break: break-word;
+}
+
 /* Engraved Mono Labels & Badges */
 .eyebrow,
 .mono-label {
@@ -1075,6 +1086,42 @@ p {
   padding-top: 0.15rem;
 }
 
+.policy-meta-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.policy-meta-list li {
+  display: grid;
+  grid-template-columns: 128px minmax(0, 1fr);
+  gap: 0.75rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--border-metal);
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.policy-meta-list li:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.policy-meta-list strong {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--page-accent-bright);
+  padding-top: 0.15rem;
+}
+
+.policy-note {
+  margin: 1rem 0 0;
+}
+
 .toc-pills {
   display: flex;
   flex-wrap: wrap;
@@ -1267,6 +1314,11 @@ p {
 
   .episode-spec-list li {
     grid-template-columns: 84px minmax(0, 1fr);
+  }
+
+  .policy-meta-list li {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
   }
 }
 

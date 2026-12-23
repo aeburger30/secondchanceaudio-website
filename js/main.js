@@ -132,7 +132,7 @@
       button.textContent = copied ? 'Copied!' : email;
       if (feedbackEl) {
         feedbackEl.textContent = copied
-          ? 'Copied admin@secondchanceaudio.com to clipboard.'
+          ? 'Copied ' + email + ' to clipboard.'
           : 'Email: ' + email;
       }
 
